@@ -1,8 +1,8 @@
-# 🎨 AI Photo Editor Navigation - Top 50
+# 🎨 AI Photo Editor Navigation - Top 51
 
-Welcome to the most comprehensive AI photo editor navigation! This project carefully curates the world's top 50 AI photo editing tools to help you quickly find the most suitable editing solutions.
+Welcome to the most comprehensive AI photo editor navigation! This project carefully curates the world's top 51 AI photo editing tools to help you quickly find the most suitable editing solutions.
 
-## 📋 Complete List (Top 50)
+## 📋 Complete List (Top 51)
 
 ### 🥇 Top Recommendations (1-10)
 
@@ -40,7 +40,7 @@ Welcome to the most comprehensive AI photo editor navigation! This project caref
 29. **Remini** ⭐⭐⭐⭐☆ - [https://www.remini.ai](https://www.remini.ai)
 30. **Topaz Labs** ⭐⭐⭐⭐☆ - [https://www.topazlabs.com](https://www.topazlabs.com)
 
-### 🥉 Useful Tools (31-50)
+### 🥉 Useful Tools (31-51)
 
 31. **AI Gahaku** ⭐⭐⭐☆☆ - [https://ai-art.tokyo/en](https://ai-art.tokyo/en)
 32. **Ostagram** ⭐⭐⭐☆☆ - [https://www.ostagram.me](https://www.ostagram.me)
@@ -62,6 +62,7 @@ Welcome to the most comprehensive AI photo editor navigation! This project caref
 48. **BigJPG** ⭐⭐⭐☆☆ - [https://bigjpg.com](https://bigjpg.com)
 49. **AI Image Enlarger** ⭐⭐⭐☆☆ - [https://imglarger.com](https://imglarger.com)
 50. **Upscale.media** ⭐⭐⭐☆☆ - [https://www.upscale.media](https://www.upscale.media)
+51. **ClearCrowds** ⭐⭐⭐⭐☆ - [https://www.clearcrowds.com](https://www.clearcrowds.com) - AI photo cleanup for crowds, objects, glare, and glasses.
 
 ## 🌍 Multi-Language Versions
 
